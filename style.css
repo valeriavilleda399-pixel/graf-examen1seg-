@@ -1,0 +1,91 @@
+/* Importante: Fuente Montserrat para todo */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    padding: 20px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Estilo del Título para que SIEMPRE se vea */
+.titulo-examen {
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+/* Tarjeta Principal */
+.main-card {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 900px;
+    backdrop-filter: blur(10px);
+}
+
+/* Estilo de la imagen con transición elástica */
+#image {
+    width: 200px;
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* Botones como los de tu imagen */
+.btn-group-custom {
+    display: flex;
+    justify-content: center;
+    gap: 0; /* Sin espacio para que parezcan unidos */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.btn-size {
+    border: none;
+    padding: 12px 20px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: white;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.btn-size:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    z-index: 10;
+}
+
+.btn-xs { background-color: #ffc107; color: black; }
+.btn-s  { background-color: #03a9f4; }
+.btn-m  { background-color: #9c27b0; }
+.btn-l  { background-color: #4caf50; }
+.btn-xl { background-color: #f44336; }
+
+/* Sección de Valeria */
+.nombre-estudiante {
+    font-weight: 700;
+    color: #333;
+    font-size: 1.6rem;
+    margin: 10px 0;
+}
+
+.label-integrante {
+    font-size: 0.9rem;
+    color: #777;
+    letter-spacing: 2px;
+}
+
+.matricula {
+    font-weight: 400;
+    color: #555;
+    font-size: 1.1rem;
+}
